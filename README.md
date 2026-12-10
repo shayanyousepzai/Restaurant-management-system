@@ -50,9 +50,10 @@ mingw32-make -j4
 .\build\release\RestaurantManagement.exe
 ```
 
-The source project consists of `main.cpp`, `mainwindow.h`, `mainwindow.cpp`, and `RestaurantManagement.pro`. A prebuilt Windows runtime is distributed separately from the source repository.
+The source project consists of `main.cpp`, `mainwindow.h`, `mainwindow.cpp`, and `RestaurantManagement.pro`. The source repository omits build output; build the application locally with the commands above.
 
 ## Verification
 
 Built with Qt 5.15.2 and MinGW 8.1 using `-std=gnu++11`. GUI verification covered all five menu items, quantity increase/decrease, removal, empty-cart validation, billing, receipt cancellation, and completing/clearing an order. For all five menu items once each, the expected calculation is subtotal ₹670, GST ₹34, total ₹704.
+
 
